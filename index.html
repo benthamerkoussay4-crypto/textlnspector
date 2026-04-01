@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentence Analysis</title>
+</head>
+<body>
+
+<h2>Sentence Analysis</h2>
+
+<script>
+let sentence = prompt("Enter a sentence ending with a point:");
+
+let length = 0;
+let words = 1;
+let vowels = 0;
+
+let i = 0;
+
+while (sentence[i] !== ".") {
+    let char = sentence[i];
+
+    // count characters
+    length++;
+
+    // count words
+    if (char === " ") {
+        words++;
+    }
+
+    // count vowels
+    if (
+        char === "a" || char === "e" || char === "i" ||
+        char === "o" || char === "u" ||
+        char === "A" || char === "E" || char === "I" ||
+        char === "O" || char === "U"
+    ) {
+        vowels++;
+    }
+
+    i++;
+}
+
+// display results
+console.log("Length:", length);
+console.log("Words:", words);
+console.log("Vowels:", vowels);
+
+alert(
+    "Length: " + length +
+    "\nWords: " + words +
+    "\nVowels: " + vowels
+);
+</script>
+
+</body>
+</html>
